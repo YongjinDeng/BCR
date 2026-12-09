@@ -1,0 +1,10 @@
+kernel,check,n,max_abs_error,pass_check
+TRK585,mass_closure,4086,1.532107773982716e-14,True
+TRK585,N_tilde_plus_epsilon,4086,1.426636586643326e-14,True
+GEO585_HIST,mass_closure,4080,7.674971769233707e-13,True
+GEO585_HIST,N_tilde_plus_epsilon,4080,1.4210854715202004e-14,True
+GEO585_VE,mass_closure,4080,2.0945467582578203e-12,True
+GEO585_VE,N_tilde_plus_epsilon,4080,1.4432899320127035e-14,True
+GISO585,mass_closure,4086,3.5837999234900053e-13,True
+GISO585,N_tilde_plus_epsilon,4086,1.4287182548144983e-14,True
+TRK585,reproduce_W2,4086,1.727444285393176e-07,True

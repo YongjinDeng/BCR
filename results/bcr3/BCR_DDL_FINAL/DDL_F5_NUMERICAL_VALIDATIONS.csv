@@ -1,0 +1,16 @@
+check,kernel,n,max_abs_error,tolerance,status
+kernel mass closure,TRK585,4086,5.551115123125783e-16,1e-09,PASS
+N = Ntilde + epsilon,TRK585,4086,1.426636586643326e-14,1e-09,PASS
+kernel mass closure,GEO585_HIST,4080,5.551115123125783e-16,1e-09,PASS
+N = Ntilde + epsilon,GEO585_HIST,4080,1.4210854715202004e-14,1e-09,PASS
+kernel mass closure,GEO585_VE,4080,4.440892098500626e-16,1e-09,PASS
+N = Ntilde + epsilon,GEO585_VE,4080,1.4432899320127035e-14,1e-09,PASS
+kernel mass closure,GISO585,4086,1.2212453270876722e-15,1e-09,PASS
+N = Ntilde + epsilon,GISO585,4086,1.4287182548144983e-14,1e-09,PASS
+single-band limit Ntilde = atlas mean,TRK585,4086,1.4210854715202004e-14,1e-12,PASS
+single-band limit Ntilde = atlas mean,GEO585_HIST,4080,2.1316282072803006e-14,1e-12,PASS
+single-band limit Ntilde = atlas mean,GISO585,4086,4.263256414560601e-14,1e-12,PASS
+TRK reproduction of W2 N_lin,TRK585,4086,1.727444285393176e-07,1e-05,PASS
+six-shell reaggregation reproduces B+P,GEO_585_Ve,982,1.0658141036401503e-14,1e-08,PASS
+six-shell reaggregation reproduces B+P,GISO_585_RADIAL,982,1.7763568394002505e-14,1e-08,PASS
+six-shell reaggregation reproduces B+P,TRK_585,982,1.4210854715202004e-14,1e-08,PASS

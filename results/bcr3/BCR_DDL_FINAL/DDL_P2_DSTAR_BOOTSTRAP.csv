@@ -1,0 +1,3 @@
+comparison,n_patients,bootstrap_B,seed,dstar_identified_fraction,dstar_band_median,dstar_band_q025,dstar_band_q975,full_R2_point_patient_equal
+TRK_GEO,61,10000,20261206,1.0,"(2,4]","(0,2]","(8,10]",0.87580024719625
+TRK_GISO,61,10000,20261206,1.0,"(-2,0]","(-5,-2]","(0,2]",0.9168838450939032

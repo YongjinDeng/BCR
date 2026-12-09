@@ -1,0 +1,21 @@
+# Local and controlled inputs
+config/DATA_PATHS.local.json
+controlled_inputs/
+raw_data/
+patient_data/
+**/RTDOSE/
+**/*.dcm
+**/*.nii
+**/*.nii.gz
+**/*.trk
+**/*.tck
+**/*mask*
+**/*lesion*
+**/*checkpoint*
+**/*.partial.csv
+**/*.partial.json
+**/__pycache__/
+**/.venv/
+**/venv/
+*.log
+.env

@@ -1,0 +1,9 @@
+analysis_set,units,patients,coverage_note
+W2 valid mapped exposure,4147,68,all valid region-level exposure rows
+Fixed low-local-dose set,1009,62,original fixed set; not reselected under perturbation
+TRK >=30 Gy within low set,36,20,threshold descriptor; TRK is not a damage gold standard
+TRK/GEO discordant at 30 Gy,26,24,11 TRK-only high; 15 GEO-only high
+low set with envelope shell decomposition,982,61,27 cells in patient 68 lack 95% Rx envelope
+TRK-high36 with envelope shell decomposition,36,20,all 36 shell-decomposable
+No 95% Rx envelope on dose grid,0,1,patient 68
+Legacy status blank but envelope voxels present,,12,"12 patients; 132 low-set cells and 8 high-set cells; sets overlap, do not sum; status string missing, not absent envelope"

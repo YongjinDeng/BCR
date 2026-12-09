@@ -1,0 +1,3 @@
+table,rows_before,rows_after,duplicates_removed,key
+P2,168,168,0,"set, comparison, band_index, band"
+ROBUSTNESS_P1,112,112,0,"scenario, estimand"

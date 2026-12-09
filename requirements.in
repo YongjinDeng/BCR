@@ -1,0 +1,7 @@
+# Direct top-level runtime dependencies for the frozen DDL workflows.
+nibabel==5.5.0
+numpy==2.2.6
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.14.1
+matplotlib==3.11.2

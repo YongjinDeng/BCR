@@ -1,0 +1,13 @@
+kernel,check,max_abs_error,tolerance,pass
+TRK585,N_reproduces_original,0.0,1e-05,True
+TRK585,kernel_mass_reproduces_original,0.0,1e-08,True
+TRK585,14_band_mass_closure,1.5654144647214707e-14,1e-09,True
+TRK585,N_minus_Ntilde_minus_epsilon,1.0658141036401503e-14,1e-09,True
+GEO585_HIST,N_reproduces_original,0.0,1e-05,True
+GEO585_HIST,kernel_mass_reproduces_original,0.0,1e-08,True
+GEO585_HIST,14_band_mass_closure,6.983302824892235e-13,1e-09,True
+GEO585_HIST,N_minus_Ntilde_minus_epsilon,1.0658141036401503e-14,1e-09,True
+GISO585,N_reproduces_original,0.0,1e-05,True
+GISO585,kernel_mass_reproduces_original,0.0,1e-08,True
+GISO585,14_band_mass_closure,3.8058445284150366e-13,1e-09,True
+GISO585,N_minus_Ntilde_minus_epsilon,1.0658141036401503e-14,1e-09,True

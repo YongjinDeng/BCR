@@ -1,0 +1,8 @@
+{
+  "controlled_archive_root": "../controlled_inputs/BCR",
+  "data_root": "C:/BCRdata",
+  "raw_data_root": "C:/BCRdata/00_RAW_DATA/BCR_download",
+  "template_root": "../dependencies/BCR_W2_TEMPLATE_V2_20261124",
+  "output_root": "C:/BCRdata/03_EXTERNAL_WORK/BCR_external_work/BCR_reproduction_runs",
+  "decision_file": "provenance/CLAUDE_15_FINAL_DECISION.txt"
+}
